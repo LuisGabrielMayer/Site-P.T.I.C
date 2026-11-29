@@ -129,6 +129,7 @@ Design	Primeiro uma versão no Figma, depois o site em HTML, CSS e JavaScript, c
 Ilustrações	Cinco cenas e quatro diagramas desenhados do zero em SVG, no lugar de imagens da internet
 Correções	Ilustrações que não combinavam com o texto foram refeitas e algumas afirmações foram ajustadas depois de comparar com as fontes
 Carta	O texto é do autor. A IA só corrigiu pontuação e digitação
+
 👤 Autor
 
 Luís Gabriel Mayer Semcovici 1º Ano · Desenvolvimento de Sistemas · Etec Sebrae
